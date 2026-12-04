@@ -72,7 +72,7 @@ test('B3: si dos golpes se pisan, manda el hit más cercano', () => {
   const sheet = pngSize(sheetPath);
   const portrait = pngSize(portraitPath);
   assert.deepStrictEqual(sheet, { w: 1152, h: 384 });
-  assert.deepStrictEqual(portrait, { w: 238, h: 384 });
+  assert.deepStrictEqual(portrait, { w: 384, h: 384 });
   assert.equal(fs.existsSync(path.join(root, 'assets', 'ui', 'parade-feather-sheet.png')), false);
 });
 
@@ -122,7 +122,7 @@ test('B6: Veil Boat en 3/4, el ciclo de cuatro cuadros dura un compás', () => {
   const sheet = pngSize(path.join(root, 'assets', 'bosses', 'veil-boat', 'spritesheet.png'));
   const portrait = pngSize(path.join(root, 'assets', 'bosses', 'veil-boat', 'portrait.png'));
   assert.deepStrictEqual(sheet, { w: 1152, h: 384 });
-  assert.deepStrictEqual(portrait, { w: 396, h: 384 });
+  assert.deepStrictEqual(portrait, { w: 384, h: 384 });
 });
 
 test('B7: el pico del cast de Veil Boat cae en el golpe', () => {
@@ -171,7 +171,7 @@ test('B8: Tower Chime en 3/4, el cuadro 0 abre el compás y a 60 bpm dura 750 ms
   const sheet = pngSize(path.join(root, 'assets', 'bosses', 'tower-chime', 'spritesheet.png'));
   const portrait = pngSize(path.join(root, 'assets', 'bosses', 'tower-chime', 'portrait.png'));
   assert.deepStrictEqual(sheet, { w: 1152, h: 384 });
-  assert.deepStrictEqual(portrait, { w: 262, h: 384 });
+  assert.deepStrictEqual(portrait, { w: 384, h: 384 });
 });
 
 test('B9: el pico del cast de Tower Chime cae en el golpe y a 60 bpm son 300 ms', () => {

@@ -254,6 +254,9 @@
     var cellW = spec.cell[0];
     var cellH = spec.cell[1];
     var scale = Math.min(destW / cellW, destH / cellH);
+    var snapped = Math.floor((cellW * scale) / 16) * 16;
+    if (snapped < 16) snapped = 16;
+    scale = snapped / cellW;
     var anchorDestX = destW / 2;
     var anchorDestY = destH - (cellH - spec.anchor.y) * scale;
     return {
