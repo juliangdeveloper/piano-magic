@@ -8,7 +8,7 @@
     "boss": 20
   },
   "id": "russian-folk-song",
-  "title": "Russian Folk Song",
+  "title": "russian-folk-song",
   "tune": "",
   "bpm": 100,
   "timeSig": [
@@ -129,25 +129,29 @@
           "pitch": "G4",
           "beat": 0,
           "dur": 1,
-          "hand": "R"
+          "hand": "R",
+          "finger": 5
         },
         {
           "pitch": "F4",
           "beat": 1,
           "dur": 1,
-          "hand": "R"
+          "hand": "R",
+          "finger": 4
         },
         {
           "pitch": "E4",
           "beat": 2,
           "dur": 1,
-          "hand": "R"
+          "hand": "R",
+          "finger": 3
         },
         {
           "pitch": "D4",
           "beat": 3,
           "dur": 1,
-          "hand": "R"
+          "hand": "R",
+          "finger": 2
         }
       ]
     },
@@ -159,13 +163,15 @@
           "pitch": "C3",
           "beat": 0,
           "dur": 2,
-          "hand": "L"
+          "hand": "L",
+          "finger": 5
         },
         {
           "pitch": "C3",
           "beat": 2,
           "dur": 2,
-          "hand": "L"
+          "hand": "L",
+          "finger": 5
         }
       ]
     },
@@ -176,6 +182,489 @@
     },
     {
       "i": 5,
+      "kind": "hole",
+      "notes": []
+    },
+    {
+      "i": 6,
+      "kind": "defend",
+      "notes": [
+        {
+          "pitch": "C3",
+          "beat": 0,
+          "dur": 1,
+          "hand": "L",
+          "finger": 3
+        },
+        {
+          "pitch": "E4",
+          "beat": 0,
+          "dur": 1,
+          "hand": "R",
+          "finger": 1
+        },
+        {
+          "pitch": "G4",
+          "beat": 0,
+          "dur": 1,
+          "hand": "R",
+          "finger": 3
+        },
+        {
+          "pitch": "C3",
+          "beat": 1,
+          "dur": 1,
+          "hand": "L",
+          "finger": 3
+        },
+        {
+          "pitch": "E4",
+          "beat": 1,
+          "dur": 1,
+          "hand": "R",
+          "finger": 1
+        },
+        {
+          "pitch": "G4",
+          "beat": 1,
+          "dur": 1,
+          "hand": "R",
+          "finger": 3
+        },
+        {
+          "pitch": "C3",
+          "beat": 2,
+          "dur": 1,
+          "hand": "L",
+          "finger": 3
+        },
+        {
+          "pitch": "E4",
+          "beat": 2,
+          "dur": 1,
+          "hand": "R",
+          "finger": 1
+        },
+        {
+          "pitch": "G4",
+          "beat": 2,
+          "dur": 1,
+          "hand": "R",
+          "finger": 3
+        },
+        {
+          "pitch": "C3",
+          "beat": 3,
+          "dur": 1,
+          "hand": "L",
+          "finger": 3
+        },
+        {
+          "pitch": "E4",
+          "beat": 3,
+          "dur": 1,
+          "hand": "R",
+          "finger": 1
+        },
+        {
+          "pitch": "G4",
+          "beat": 3,
+          "dur": 1,
+          "hand": "R",
+          "finger": 3
+        }
+      ]
+    },
+    {
+      "i": 7,
+      "kind": "defend",
+      "notes": [
+        {
+          "pitch": "G4",
+          "beat": 0,
+          "dur": 1,
+          "hand": "R",
+          "finger": 5
+        },
+        {
+          "pitch": "F4",
+          "beat": 1,
+          "dur": 1,
+          "hand": "R",
+          "finger": 4
+        },
+        {
+          "pitch": "E4",
+          "beat": 2,
+          "dur": 1,
+          "hand": "R",
+          "finger": 3
+        },
+        {
+          "pitch": "D4",
+          "beat": 3,
+          "dur": 1,
+          "hand": "R",
+          "finger": 2
+        }
+      ]
+    },
+    {
+      "i": 8,
+      "kind": "defend",
+      "notes": [
+        {
+          "pitch": "C3",
+          "beat": 0,
+          "dur": 2,
+          "hand": "L",
+          "finger": 5
+        },
+        {
+          "pitch": "C3",
+          "beat": 2,
+          "dur": 2,
+          "hand": "L",
+          "finger": 5
+        }
+      ]
+    },
+    {
+      "i": 9,
+      "kind": "hole",
+      "notes": []
+    },
+    {
+      "i": 10,
+      "kind": "hole",
+      "notes": []
+    },
+    {
+      "i": 11,
+      "kind": "defend",
+      "notes": [
+        {
+          "pitch": "G3",
+          "beat": 0,
+          "dur": 3,
+          "hand": "L",
+          "finger": 2
+        },
+        {
+          "pitch": "G4",
+          "beat": 3,
+          "dur": 1,
+          "hand": "R",
+          "finger": 1
+        }
+      ]
+    },
+    {
+      "i": 12,
+      "kind": "defend",
+      "notes": [
+        {
+          "pitch": "A4",
+          "beat": 0,
+          "dur": 1,
+          "hand": "R",
+          "finger": 2
+        },
+        {
+          "pitch": "A4",
+          "beat": 1,
+          "dur": 1,
+          "hand": "R"
+        },
+        {
+          "pitch": "G4",
+          "beat": 2,
+          "dur": 1,
+          "hand": "R",
+          "finger": 1
+        },
+        {
+          "pitch": "G4",
+          "beat": 3,
+          "dur": 1,
+          "hand": "R"
+        }
+      ]
+    },
+    {
+      "i": 13,
+      "kind": "defend",
+      "notes": [
+        {
+          "pitch": "G3",
+          "beat": 0,
+          "dur": 2,
+          "hand": "L",
+          "finger": 2
+        },
+        {
+          "pitch": "F3",
+          "beat": 2,
+          "dur": 2,
+          "hand": "L",
+          "finger": 1
+        }
+      ]
+    },
+    {
+      "i": 14,
+      "kind": "hole",
+      "notes": []
+    },
+    {
+      "i": 15,
+      "kind": "hole",
+      "notes": []
+    },
+    {
+      "i": 16,
+      "kind": "defend",
+      "notes": [
+        {
+          "pitch": "G3",
+          "beat": 0,
+          "dur": 3,
+          "hand": "L",
+          "finger": 2
+        },
+        {
+          "pitch": "G4",
+          "beat": 3,
+          "dur": 1,
+          "hand": "R",
+          "finger": 1
+        }
+      ]
+    },
+    {
+      "i": 17,
+      "kind": "defend",
+      "notes": [
+        {
+          "pitch": "A4",
+          "beat": 0,
+          "dur": 1,
+          "hand": "R",
+          "finger": 2
+        },
+        {
+          "pitch": "A4",
+          "beat": 1,
+          "dur": 1,
+          "hand": "R"
+        },
+        {
+          "pitch": "G4",
+          "beat": 2,
+          "dur": 1,
+          "hand": "R",
+          "finger": 1
+        },
+        {
+          "pitch": "G4",
+          "beat": 3,
+          "dur": 1,
+          "hand": "R"
+        }
+      ]
+    },
+    {
+      "i": 18,
+      "kind": "defend",
+      "notes": [
+        {
+          "pitch": "G3",
+          "beat": 0,
+          "dur": 2,
+          "hand": "L",
+          "finger": 2
+        },
+        {
+          "pitch": "F3",
+          "beat": 2,
+          "dur": 2,
+          "hand": "L",
+          "finger": 1
+        }
+      ]
+    },
+    {
+      "i": 19,
+      "kind": "hole",
+      "notes": []
+    },
+    {
+      "i": 20,
+      "kind": "hole",
+      "notes": []
+    },
+    {
+      "i": 21,
+      "kind": "defend",
+      "notes": [
+        {
+          "pitch": "C3",
+          "beat": 0,
+          "dur": 1,
+          "hand": "L",
+          "finger": 3
+        },
+        {
+          "pitch": "F4",
+          "beat": 0,
+          "dur": 1,
+          "hand": "R",
+          "finger": 2
+        },
+        {
+          "pitch": "A4",
+          "beat": 0,
+          "dur": 1,
+          "hand": "R",
+          "finger": 4
+        },
+        {
+          "pitch": "C3",
+          "beat": 1,
+          "dur": 1,
+          "hand": "L",
+          "finger": 3
+        },
+        {
+          "pitch": "F4",
+          "beat": 1,
+          "dur": 1,
+          "hand": "R",
+          "finger": 2
+        },
+        {
+          "pitch": "A4",
+          "beat": 1,
+          "dur": 1,
+          "hand": "R",
+          "finger": 4
+        },
+        {
+          "pitch": "C3",
+          "beat": 2,
+          "dur": 1,
+          "hand": "L",
+          "finger": 3
+        },
+        {
+          "pitch": "F4",
+          "beat": 2,
+          "dur": 1,
+          "hand": "R",
+          "finger": 2
+        },
+        {
+          "pitch": "A4",
+          "beat": 2,
+          "dur": 1,
+          "hand": "R",
+          "finger": 4
+        },
+        {
+          "pitch": "C3",
+          "beat": 3,
+          "dur": 1,
+          "hand": "L",
+          "finger": 3
+        },
+        {
+          "pitch": "F4",
+          "beat": 3,
+          "dur": 1,
+          "hand": "R",
+          "finger": 2
+        },
+        {
+          "pitch": "A4",
+          "beat": 3,
+          "dur": 1,
+          "hand": "R",
+          "finger": 4
+        }
+      ]
+    },
+    {
+      "i": 22,
+      "kind": "defend",
+      "notes": [
+        {
+          "pitch": "A4",
+          "beat": 0,
+          "dur": 1,
+          "hand": "R",
+          "finger": 4
+        },
+        {
+          "pitch": "A4",
+          "beat": 1,
+          "dur": 1,
+          "hand": "R"
+        },
+        {
+          "pitch": "G4",
+          "beat": 2,
+          "dur": 1,
+          "hand": "R",
+          "finger": 3
+        },
+        {
+          "pitch": "G4",
+          "beat": 3,
+          "dur": 1,
+          "hand": "R"
+        }
+      ]
+    },
+    {
+      "i": 23,
+      "kind": "defend",
+      "notes": [
+        {
+          "pitch": "A4",
+          "beat": 0,
+          "dur": 2,
+          "hand": "R",
+          "finger": 3
+        },
+        {
+          "pitch": "G3",
+          "beat": 0,
+          "dur": 2,
+          "hand": "L",
+          "finger": 2
+        }
+      ]
+    },
+    {
+      "i": 24,
+      "kind": "defend",
+      "notes": [
+        {
+          "pitch": "C3",
+          "beat": 0,
+          "dur": 4,
+          "hand": "L",
+          "finger": 5
+        }
+      ]
+    },
+    {
+      "i": 25,
+      "kind": "hole",
+      "notes": []
+    },
+    {
+      "i": 26,
       "kind": "hole",
       "notes": []
     }
