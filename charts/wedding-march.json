@@ -8,7 +8,7 @@
     "boss": 20
   },
   "id": "wedding-march",
-  "title": "Wedding March",
+  "title": "wedding-march",
   "tune": "",
   "bpm": 100,
   "timeSig": [
@@ -430,6 +430,16 @@
           "hand": "R"
         }
       ]
+    },
+    {
+      "i": 16,
+      "kind": "hole",
+      "notes": []
+    },
+    {
+      "i": 17,
+      "kind": "hole",
+      "notes": []
     }
   ]
 }

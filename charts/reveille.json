@@ -8,7 +8,7 @@
     "boss": 20
   },
   "id": "reveille",
-  "title": "Reveille",
+  "title": "reveille",
   "tune": "",
   "bpm": 100,
   "timeSig": [
@@ -96,6 +96,16 @@
           "finger": 3
         }
       ]
+    },
+    {
+      "i": 4,
+      "kind": "hole",
+      "notes": []
+    },
+    {
+      "i": 5,
+      "kind": "hole",
+      "notes": []
     }
   ]
 }

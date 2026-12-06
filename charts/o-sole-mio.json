@@ -8,7 +8,7 @@
     "boss": 20
   },
   "id": "o-sole-mio",
-  "title": "O Sole Mio",
+  "title": "o-sole-mio",
   "tune": "",
   "bpm": 100,
   "timeSig": [
@@ -346,6 +346,16 @@
           "hand": "R"
         }
       ]
+    },
+    {
+      "i": 22,
+      "kind": "hole",
+      "notes": []
+    },
+    {
+      "i": 23,
+      "kind": "hole",
+      "notes": []
     }
   ]
 }

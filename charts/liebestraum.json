@@ -8,7 +8,7 @@
     "boss": 20
   },
   "id": "liebestraum",
-  "title": "Liebestraum Liszt",
+  "title": "liebestraum",
   "tune": "",
   "bpm": 100,
   "timeSig": [
@@ -354,6 +354,16 @@
           "hand": "R"
         }
       ]
+    },
+    {
+      "i": 23,
+      "kind": "hole",
+      "notes": []
+    },
+    {
+      "i": 24,
+      "kind": "hole",
+      "notes": []
     }
   ]
 }

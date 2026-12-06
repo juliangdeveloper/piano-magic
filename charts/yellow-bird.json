@@ -8,7 +8,7 @@
     "boss": 20
   },
   "id": "yellow-bird",
-  "title": "Yellow Bird",
+  "title": "yellow-bird",
   "tune": "",
   "bpm": 100,
   "timeSig": [
@@ -206,6 +206,16 @@
           "hand": "R"
         }
       ]
+    },
+    {
+      "i": 12,
+      "kind": "hole",
+      "notes": []
+    },
+    {
+      "i": 13,
+      "kind": "hole",
+      "notes": []
     }
   ]
 }

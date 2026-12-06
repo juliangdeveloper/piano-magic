@@ -8,7 +8,7 @@
     "boss": 20
   },
   "id": "song-of-joy",
-  "title": "Song of Joy Beethoven",
+  "title": "song-of-joy",
   "tune": "",
   "bpm": 100,
   "timeSig": [
@@ -396,6 +396,16 @@
           "hand": "L"
         }
       ]
+    },
+    {
+      "i": 18,
+      "kind": "hole",
+      "notes": []
+    },
+    {
+      "i": 19,
+      "kind": "hole",
+      "notes": []
     }
   ]
 }

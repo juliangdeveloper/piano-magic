@@ -605,12 +605,12 @@
       portrait: 'assets/bosses/habanera/portrait.png'
     },
     {
-      id: 'joshua-ponses',
+      id: 'joshua-fought-the-battle-of-jericho',
       label: 'Joshua Fought the Battle of Jericho',
-      chart: 'charts/joshua-ponses.json',
-      sprite: 'assets/bosses/joshua-ponses/spritesheet.png',
-      timings: 'assets/bosses/joshua-ponses/timings.json',
-      portrait: 'assets/bosses/joshua-ponses/portrait.png'
+      chart: 'charts/joshua-fought-the-battle-of-jericho.json',
+      sprite: 'assets/bosses/joshua-fought-the-battle-of-jericho/spritesheet.png',
+      timings: 'assets/bosses/joshua-fought-the-battle-of-jericho/timings.json',
+      portrait: 'assets/bosses/joshua-fought-the-battle-of-jericho/portrait.png'
     },
     {
       id: 'dark-eyes',

@@ -8,7 +8,7 @@
     "boss": 20
   },
   "id": "row-your-boat",
-  "title": "Row Your Boat",
+  "title": "row-your-boat",
   "tune": "",
   "bpm": 100,
   "timeSig": [
@@ -160,6 +160,179 @@
     },
     {
       "i": 11,
+      "kind": "hole",
+      "notes": []
+    },
+    {
+      "i": 12,
+      "kind": "defend",
+      "notes": [
+        {
+          "pitch": "G4",
+          "beat": 0,
+          "dur": 1,
+          "hand": "R",
+          "finger": 4
+        },
+        {
+          "pitch": "G4",
+          "beat": 1,
+          "dur": 1,
+          "hand": "R"
+        },
+        {
+          "pitch": "G4",
+          "beat": 2,
+          "dur": 1,
+          "hand": "R"
+        }
+      ]
+    },
+    {
+      "i": 13,
+      "kind": "defend",
+      "notes": [
+        {
+          "pitch": "D4",
+          "beat": 0,
+          "dur": 1,
+          "hand": "R",
+          "finger": 2
+        },
+        {
+          "pitch": "D4",
+          "beat": 1,
+          "dur": 1,
+          "hand": "R"
+        },
+        {
+          "pitch": "D4",
+          "beat": 2,
+          "dur": 1,
+          "hand": "R"
+        }
+      ]
+    },
+    {
+      "i": 14,
+      "kind": "defend",
+      "notes": [
+        {
+          "pitch": "B3",
+          "beat": 0,
+          "dur": 1,
+          "hand": "L",
+          "finger": 1
+        },
+        {
+          "pitch": "B3",
+          "beat": 1,
+          "dur": 1,
+          "hand": "L"
+        },
+        {
+          "pitch": "B3",
+          "beat": 2,
+          "dur": 1,
+          "hand": "L"
+        }
+      ]
+    },
+    {
+      "i": 15,
+      "kind": "defend",
+      "notes": [
+        {
+          "pitch": "G3",
+          "beat": 0,
+          "dur": 1,
+          "hand": "L",
+          "finger": 3
+        },
+        {
+          "pitch": "G3",
+          "beat": 1,
+          "dur": 1,
+          "hand": "L"
+        },
+        {
+          "pitch": "G3",
+          "beat": 2,
+          "dur": 1,
+          "hand": "L"
+        }
+      ]
+    },
+    {
+      "i": 16,
+      "kind": "hole",
+      "notes": []
+    },
+    {
+      "i": 17,
+      "kind": "hole",
+      "notes": []
+    },
+    {
+      "i": 18,
+      "kind": "defend",
+      "notes": [
+        {
+          "pitch": "D4",
+          "beat": 0,
+          "dur": 2,
+          "hand": "R",
+          "finger": 2
+        },
+        {
+          "pitch": "C4",
+          "beat": 2,
+          "dur": 1,
+          "hand": "R",
+          "finger": 1
+        }
+      ]
+    },
+    {
+      "i": 19,
+      "kind": "defend",
+      "notes": [
+        {
+          "pitch": "B3",
+          "beat": 0,
+          "dur": 2,
+          "hand": "L",
+          "finger": 1
+        },
+        {
+          "pitch": "A3",
+          "beat": 2,
+          "dur": 1,
+          "hand": "L",
+          "finger": 2
+        }
+      ]
+    },
+    {
+      "i": 20,
+      "kind": "defend",
+      "notes": [
+        {
+          "pitch": "G3",
+          "beat": 0,
+          "dur": 3,
+          "hand": "L",
+          "finger": 3
+        }
+      ]
+    },
+    {
+      "i": 21,
+      "kind": "hole",
+      "notes": []
+    },
+    {
+      "i": 22,
       "kind": "hole",
       "notes": []
     }

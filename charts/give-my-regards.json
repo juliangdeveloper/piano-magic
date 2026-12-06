@@ -8,7 +8,7 @@
     "boss": 20
   },
   "id": "give-my-regards",
-  "title": "Give My Regards to Broadway",
+  "title": "give-my-regards",
   "tune": "",
   "bpm": 100,
   "timeSig": [
@@ -37,14 +37,20 @@
       "notes": [
         {
           "pitch": "E4",
-          "beat": 1,
+          "beat": 0,
           "dur": 1,
           "hand": "R"
         },
         {
           "pitch": "F4",
-          "beat": 2,
+          "beat": 1,
           "dur": 2,
+          "hand": "R"
+        },
+        {
+          "pitch": "G4",
+          "beat": 3,
+          "dur": 1,
           "hand": "R"
         }
       ]
@@ -55,7 +61,13 @@
       "notes": [
         {
           "pitch": "A4",
-          "beat": 1,
+          "beat": 0,
+          "dur": 2,
+          "hand": "R"
+        },
+        {
+          "pitch": "Bb4",
+          "beat": 2,
           "dur": 2,
           "hand": "R"
         }
@@ -64,7 +76,14 @@
     {
       "i": 3,
       "kind": "defend",
-      "notes": []
+      "notes": [
+        {
+          "pitch": "D5",
+          "beat": 0,
+          "dur": 4,
+          "hand": "R"
+        }
+      ]
     },
     {
       "i": 4,
@@ -72,8 +91,14 @@
       "notes": [
         {
           "pitch": "D5",
-          "beat": 1,
+          "beat": 0,
           "dur": 3,
+          "hand": "R"
+        },
+        {
+          "pitch": "Bb4",
+          "beat": 3,
+          "dur": 1,
           "hand": "R"
         }
       ]
@@ -94,18 +119,24 @@
       "notes": [
         {
           "pitch": "A4",
-          "beat": 1,
+          "beat": 0,
           "dur": 1,
           "hand": "R"
         },
         {
           "pitch": "Bb4",
-          "beat": 2,
+          "beat": 1,
           "dur": 1,
           "hand": "R"
         },
         {
           "pitch": "C5",
+          "beat": 2,
+          "dur": 1,
+          "hand": "R"
+        },
+        {
+          "pitch": "D5",
           "beat": 3,
           "dur": 1,
           "hand": "R"
@@ -118,7 +149,13 @@
       "notes": [
         {
           "pitch": "D5",
-          "beat": 1,
+          "beat": 0,
+          "dur": 2,
+          "hand": "R"
+        },
+        {
+          "pitch": "C5",
+          "beat": 2,
           "dur": 2,
           "hand": "R"
         }
@@ -127,7 +164,14 @@
     {
       "i": 9,
       "kind": "defend",
-      "notes": []
+      "notes": [
+        {
+          "pitch": "C5",
+          "beat": 0,
+          "dur": 4,
+          "hand": "R"
+        }
+      ]
     },
     {
       "i": 10,
@@ -135,7 +179,7 @@
       "notes": [
         {
           "pitch": "C5",
-          "beat": 1,
+          "beat": 0,
           "dur": 3,
           "hand": "R"
         }
@@ -157,14 +201,20 @@
       "notes": [
         {
           "pitch": "E4",
-          "beat": 1,
+          "beat": 0,
           "dur": 1,
           "hand": "R"
         },
         {
           "pitch": "F4",
-          "beat": 2,
+          "beat": 1,
           "dur": 2,
+          "hand": "R"
+        },
+        {
+          "pitch": "G4",
+          "beat": 3,
+          "dur": 1,
           "hand": "R"
         }
       ]
@@ -175,7 +225,13 @@
       "notes": [
         {
           "pitch": "A4",
-          "beat": 1,
+          "beat": 0,
+          "dur": 2,
+          "hand": "R"
+        },
+        {
+          "pitch": "Bb4",
+          "beat": 2,
           "dur": 2,
           "hand": "R"
         }
@@ -187,7 +243,13 @@
       "notes": [
         {
           "pitch": "D5",
-          "beat": 1,
+          "beat": 0,
+          "dur": 2,
+          "hand": "R"
+        },
+        {
+          "pitch": "C5",
+          "beat": 2,
           "dur": 2,
           "hand": "R"
         }
@@ -199,18 +261,24 @@
       "notes": [
         {
           "pitch": "D5",
-          "beat": 1,
+          "beat": 0,
           "dur": 1,
           "hand": "R"
         },
         {
           "pitch": "C5",
-          "beat": 2,
+          "beat": 1,
           "dur": 1,
           "hand": "R"
         },
         {
           "pitch": "Bb4",
+          "beat": 2,
+          "dur": 1,
+          "hand": "R"
+        },
+        {
+          "pitch": "A4",
           "beat": 3,
           "dur": 1,
           "hand": "R"

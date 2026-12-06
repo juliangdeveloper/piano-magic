@@ -8,7 +8,7 @@
     "boss": 20
   },
   "id": "greensleeves",
-  "title": "Greensleeves",
+  "title": "greensleeves",
   "tune": "",
   "bpm": 100,
   "timeSig": [
@@ -259,6 +259,16 @@
     {
       "i": 15,
       "kind": "defend",
+      "notes": []
+    },
+    {
+      "i": 16,
+      "kind": "hole",
+      "notes": []
+    },
+    {
+      "i": 17,
+      "kind": "hole",
       "notes": []
     }
   ]

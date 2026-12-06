@@ -8,7 +8,7 @@
     "boss": 20
   },
   "id": "etude-in-a-minor",
-  "title": "Etude in A Minor Kohler",
+  "title": "etude-in-a-minor",
   "tune": "",
   "bpm": 100,
   "timeSig": [
@@ -284,6 +284,16 @@
           "hand": "R"
         }
       ]
+    },
+    {
+      "i": 10,
+      "kind": "hole",
+      "notes": []
+    },
+    {
+      "i": 11,
+      "kind": "hole",
+      "notes": []
     }
   ]
 }
